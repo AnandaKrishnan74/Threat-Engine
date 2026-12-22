@@ -1,0 +1,6 @@
+# Threat intel indicators (one per line)
+# Supported formats: ip:1.2.3.4, user:baduser, or a plain IP
+# This file is local/offline for safe learning.
+
+ip:203.0.113.10
+user:root

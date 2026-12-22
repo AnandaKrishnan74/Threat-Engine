@@ -1,0 +1,20 @@
+Jan 10 06:20:01 web01 sshd[1201]: Accepted password for alice from 198.51.100.20 port 5111 ssh2
+Jan 10 06:21:15 web01 sshd[1208]: Failed password for invalid user admin from 203.0.113.10 port 4242 ssh2
+Jan 10 06:21:20 web01 sshd[1208]: Failed password for invalid user admin from 203.0.113.10 port 4243 ssh2
+Jan 10 06:21:25 web01 sshd[1208]: Failed password for invalid user root from 203.0.113.10 port 4244 ssh2
+Jan 10 06:21:30 web01 sshd[1208]: Failed password for invalid user test from 203.0.113.10 port 4245 ssh2
+Jan 10 06:21:35 web01 sshd[1208]: Failed password for invalid user admin from 203.0.113.10 port 4246 ssh2
+Jan 10 06:21:40 web01 sshd[1208]: Accepted password for admin from 203.0.113.10 port 4247 ssh2
+Jan 10 06:25:01 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Jan 10 06:30:12 web01 sshd[1302]: Failed password for bob from 198.51.100.77 port 5001 ssh2
+Jan 10 06:31:02 web01 sshd[1302]: Accepted password for bob from 198.51.100.77 port 5002 ssh2
+2026-12-21T10:00:00Z firewall01 ufw: UFW BLOCK SRC=203.0.113.10 DST=10.0.0.5 PROTO=TCP DPT=22
+2026-12-21T10:00:05Z firewall01 ufw: UFW BLOCK SRC=203.0.113.10 DST=10.0.0.5 PROTO=TCP DPT=80
+2026-12-21T10:00:10Z firewall01 ufw: UFW BLOCK SRC=203.0.113.10 DST=10.0.0.5 PROTO=TCP DPT=443
+2026-12-21T10:00:15Z firewall01 ufw: UFW BLOCK SRC=203.0.113.10 DST=10.0.0.5 PROTO=TCP DPT=3389
+2026-12-21T10:00:20Z firewall01 ufw: UFW BLOCK SRC=203.0.113.10 DST=10.0.0.5 PROTO=TCP DPT=8080
+Dec 21 10:10:01 web01 sshd[2222]: Failed password for invalid user admin from 203.0.113.10 port 5252 ssh2
+Dec 21 10:10:05 web01 sshd[2222]: Failed password for invalid user admin from 203.0.113.10 port 5253 ssh2
+Dec 21 10:10:10 web01 sshd[2222]: Failed password for invalid user admin from 203.0.113.10 port 5254 ssh2
+Dec 21 10:10:15 web01 sshd[2222]: Failed password for invalid user root from 203.0.113.10 port 5255 ssh2
+Dec 21 10:10:20 web01 sshd[2222]: Failed password for invalid user test from 203.0.113.10 port 5256 ssh2

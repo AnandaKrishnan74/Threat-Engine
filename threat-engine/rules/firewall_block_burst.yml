@@ -1,0 +1,21 @@
+id: FW-001
+name: Firewall block burst from single IP
+description: Detects repeated blocked connections from the same source IP (possible scanning/probing).
+severity: low
+enabled: true
+match:
+  source: firewall
+  action: connection
+  status: blocked
+window:
+  minutes: 5
+  threshold: 5
+group_by:
+  - src_ip
+alert:
+  message: "Repeated blocked connections from {src_ip} ({count} hits in 5 minutes)"
+mitre:
+  - T1046
+tags:
+  - firewall
+  - scan

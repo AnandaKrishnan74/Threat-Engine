@@ -1,0 +1,25 @@
+id: AUTH-002
+name: Privileged login success
+description: Alerts on successful login to sensitive accounts (root/admin). Use as a high-signal event for investigation.
+severity: medium
+enabled: true
+match:
+  source: auth
+  action: login
+  status: success
+condition:
+  contains:
+    user: "admin"
+window:
+  minutes: 10
+  threshold: 1
+group_by:
+  - src_ip
+  - user
+alert:
+  message: "Sensitive account login success: user={user} from {src_ip}"
+mitre:
+  - T1078
+tags:
+  - authentication
+  - privileged

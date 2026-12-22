@@ -1,0 +1,23 @@
+id: WEB-001
+name: API unauthorized access burst
+description: Detects repeated unauthorized/failed API access from the same IP (possible credential stuffing or probing).
+severity: medium
+enabled: true
+match:
+  source: app
+  action: api_access
+  status: failed
+window:
+  minutes: 5
+  threshold: 6
+group_by:
+  - src_ip
+alert:
+  message: "Unauthorized API burst: {count} failed requests from {src_ip} within 5 minutes"
+mitre:
+  - T1110
+  - T1190
+tags:
+  - web
+  - api
+  - brute_force
