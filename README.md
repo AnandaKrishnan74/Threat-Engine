@@ -1,3 +1,16 @@
+<p align="center">
+  <img src="assets/threat-engine-banner.svg" alt="Threat Engine Banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-active-00c853?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-local_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/detection-YAML_rules-ffb020?style=for-the-badge" alt="YAML Rules" />
+  <img src="https://img.shields.io/badge/storage-SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/mode-real--time_watch-blue?style=for-the-badge" alt="Real-time" />
+</p>
+
 # Threat Detection Engine (Portfolio / Learning Project)
 
 A small, real-world style **threat detection engine** that turns security events into intelligence.
